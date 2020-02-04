@@ -2,9 +2,9 @@ Welcome to the forge-markup-measure-extensions wiki!
 
 See the README.md for instructions on how to create the measure.min.js file
 
-Examples:
+Blog: forge.autodesk.com
 
-
+Example1 - measure tool:
 How to use the measure.js tool
 
 pre-conditions:  You have built your custom build/measure.min.js file
